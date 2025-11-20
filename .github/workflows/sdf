@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio - Fran</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f9f9f9; margin: 20px; color: #333; }
+  header { text-align: center; padding-bottom: 20px; }
+  h1 { margin-bottom: 0; }
+  p { font-size: 1.1em; }
+  .projects { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .project { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 15px; width: 300px; border-radius: 5px; }
+  .project h3 { margin-top: 0; }
+  .project p { font-size: 0.95em; }
+  a { color: #0073e6; text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fran - Portfolio</h1>
+  <p>Popravljam kodove i optimiziram programe za brze i pouzdane rezultate.</p>
+</header>
+<section class="projects">
+  <article class="project">
+    <h3>Popravak greške u Python skripti</h3>
+    <p>Ispravak bugova i optimizacija za brži rad automatiziranih procesa.</p>
+  </article>
+  <article class="project">
+    <h3>Optimizacija JavaScript koda</h3>
+    <p>Poboljšanje performansi i ispravak logičkih pogrešaka u web aplikaciji.</p>
+  </article>
+  <article class="project">
+    <h3>Debugging i testiranje</h3>
+    <p>Detaljno testiranje programa i uklanjanje problema za stabilnost sustava.</p>
+  </article>
+</section>
+<footer style="text-align:center; padding-top: 20px; font-size: 0.9em; color: #888;">
+  © 2025 Fran. Svi prava pridržana.
+</footer>
+</body>
+</html>
